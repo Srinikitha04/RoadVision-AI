@@ -1,0 +1,108 @@
+{
+    "project": "RoadVision AI",
+    "step": 77,
+    "total_tests": 16,
+    "passed": 16,
+    "failed": 0,
+    "automated_checks_passed": true,
+    "manual_browser_testing_required": true,
+    "safety_validation": false,
+    "results": [
+        {
+            "test": "Python syntax",
+            "status": "PASS",
+            "details": "7 Python files verified",
+            "elapsed_seconds": 0.033
+        },
+        {
+            "test": "Model availability",
+            "status": "PASS",
+            "details": "2/2 model artifacts available",
+            "elapsed_seconds": 0.0
+        },
+        {
+            "test": "Camera-LiDAR frame alignment",
+            "status": "PASS",
+            "details": "154 camera and LiDAR frame IDs matched",
+            "elapsed_seconds": 0.024
+        },
+        {
+            "test": "Research source files",
+            "status": "PASS",
+            "details": "11/11 research sources readable",
+            "elapsed_seconds": 0.03
+        },
+        {
+            "test": "Saved XAI verification",
+            "status": "PASS",
+            "details": "Saved SHAP and YOLO XAI metrics verified",
+            "elapsed_seconds": 0.001
+        },
+        {
+            "test": "UI: Overview",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 3.31
+        },
+        {
+            "test": "UI: Camera & Road Perception",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 6.755
+        },
+        {
+            "test": "UI: LiDAR & Sensor Fusion",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 4.029
+        },
+        {
+            "test": "UI: Object Tracking",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.271
+        },
+        {
+            "test": "UI: GIS & Cartography",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 10.367
+        },
+        {
+            "test": "UI: Annotation Quality",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.781
+        },
+        {
+            "test": "UI: ADAS Intelligence",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.416
+        },
+        {
+            "test": "UI: Environmental Robustness",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.059
+        },
+        {
+            "test": "UI: Adaptive Perception",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.153
+        },
+        {
+            "test": "UI: Explainable AI",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 2.212
+        },
+        {
+            "test": "UI: Reports & Data Explorer",
+            "status": "PASS",
+            "details": "Page rendered without reported exceptions",
+            "elapsed_seconds": 5.059
+        }
+    ]
+}

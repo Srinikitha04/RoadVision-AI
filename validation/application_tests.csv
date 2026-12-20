@@ -1,0 +1,17 @@
+test,status,details,elapsed_seconds
+Python syntax,PASS,7 Python files verified,0.033
+Model availability,PASS,2/2 model artifacts available,0.0
+Camera-LiDAR frame alignment,PASS,154 camera and LiDAR frame IDs matched,0.024
+Research source files,PASS,11/11 research sources readable,0.03
+Saved XAI verification,PASS,Saved SHAP and YOLO XAI metrics verified,0.001
+UI: Overview,PASS,Page rendered without reported exceptions,3.31
+UI: Camera & Road Perception,PASS,Page rendered without reported exceptions,6.755
+UI: LiDAR & Sensor Fusion,PASS,Page rendered without reported exceptions,4.029
+UI: Object Tracking,PASS,Page rendered without reported exceptions,2.271
+UI: GIS & Cartography,PASS,Page rendered without reported exceptions,10.367
+UI: Annotation Quality,PASS,Page rendered without reported exceptions,2.781
+UI: ADAS Intelligence,PASS,Page rendered without reported exceptions,2.416
+UI: Environmental Robustness,PASS,Page rendered without reported exceptions,2.059
+UI: Adaptive Perception,PASS,Page rendered without reported exceptions,2.153
+UI: Explainable AI,PASS,Page rendered without reported exceptions,2.212
+UI: Reports & Data Explorer,PASS,Page rendered without reported exceptions,5.059

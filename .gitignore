@@ -1,0 +1,55 @@
+# Allow only selected project folders and documentation
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/app/
+!/src/
+!/validation/
+!/docs/
+!/.streamlit/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local datasets, generated outputs and backups
+/data/
+/models/
+/outputs/
+/backups/
+
+# Large files and model artifacts
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.bin
+*.zip
+*.mp4
+*.avi
+
+# Private credentials
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+credentials.json
+
+# Local screenshots and recordings
+ScreenCamera*
+ScreenCapture*
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
